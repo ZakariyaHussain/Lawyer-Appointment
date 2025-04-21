@@ -1,5 +1,6 @@
 
 import './App.css'
+import Home from './Pages/Home'
 
 
 function App() {
@@ -7,8 +8,9 @@ function App() {
   return (
     <>
       
-      <h1>My Lawyer project</h1>
-      <button className='btn btn-primary'>hello</button>
+      <h1>App</h1>
+      
+      <Home></Home>
       
     </>
   )
