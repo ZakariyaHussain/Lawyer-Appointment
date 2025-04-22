@@ -1,0 +1,98 @@
+[
+    {
+        "id": 1,
+        "image": "https://i.ibb.co.com/ksBGjVMJ/lawyer-23-2147984121.jpg",
+        "name": "Sarah L. Thompson, Esq.",
+        "specialty": "Corporate Law & Mergers",
+        "experience": "12 Years",
+        "license_number": "®CA-354298"
+    },
+    {
+        "id": 2,
+        "image": "https://i.ibb.co.com/jvZL46fZ/blonde-young-woman-standing-front-office-desk-writing-spiral-notebook-23-2148029068.jpg",
+        "name": "James R. Nguyen, Esq.",
+        "specialty": "Criminal Defense",
+        "experience": "15 Years",
+        "license_number": "®TX-278910"
+    },
+    {
+        "id": 3,
+        "image": "https://i.ibb.co.com/PZ1nHKBx/young-woman-writing-diary-with-pencil-workplace-office-23-2147943463.jpg",
+        "name": "Maria E. Sanchez, Esq.",
+        "specialty": "Immigration Law",
+        "experience": "9 Years",
+        "license_number": "®NY-184563"
+    },
+    {
+        "id": 4,
+        "image": "https://i.ibb.co.com/ccrPZfmQ/smiling-business-leader-sitting-office-desk-1262-5624.jpg",
+        "name": "William T. Morgan, Esq.",
+        "specialty": "Family Law",
+        "experience": "20 Years",
+        "license_number": "®FL-347281"
+    },
+    {
+        "id": 5,
+        "image": "https://i.ibb.co.com/3mdccXJb/high-angle-teacher-taking-notes-23-2148635374.jpg",
+        "name": "Ashley K. Patel, Esq.",
+        "specialty": "Intellectual Property",
+        "experience": "11 Years",
+        "license_number": "®WA-456738"
+    },
+    {
+        "id": 6,
+        "image": "https://i.ibb.co.com/Hfcy1cQW/male-executive-with-glasses-typi.jpg",
+        "name": "Daniel O. Brooks, Esq.",
+        "specialty": "Real Estate Law",
+        "experience": "13 Years",
+        "license_number": "®IL-394822"
+    },
+    {
+        "id": 7,
+        "image": "https://i.ibb.co.com/yFyf9TmQ/online-trader-1098-14513.jpg",
+        "name": "Kimberly M. Lee, Esq.",
+        "specialty": "Environmental Law",
+        "experience": "7 Years",
+        "license_number": "®OR-208347"
+    },
+    {
+        "id": 8,
+        "image": "https://i.ibb.co.com/S7dd1ncz/manager-with-gadgets-1098-15733.jpg",
+        "name": "Robert V. Clarke, Esq.",
+        "specialty": "Bankruptcy Law",
+        "experience": "18 Years",
+        "license_number": "®PA-903215"
+    },
+    {
+        "id": 9,
+        "image": "https://i.ibb.co.com/jvZL46fZ/blonde-young-woman-standing-front-office-desk-writing-spiral-notebook-23-2148029068.jpg",
+        "name": "Nina P. Wallace, Esq.",
+        "specialty": "Labor & Employment Law",
+        "experience": "10 Years",
+        "license_number": "®OH-782431"
+    },
+    {
+        "id": 10,
+        "image": "https://i.ibb.co.com/ymvZvJCj/confident-mature-lawyer-sitting-courtroom-23-2147898278.jpg",
+        "name": "Eric J. Daniels, Esq.",
+        "specialty": "Tax Law",
+        "experience": "14 Years",
+        "license_number": "®GA-120834"
+    },
+    {
+        "id": 11,
+        "image": "https://i.ibb.co.com/KpdMTPK7/middle-aged-business-woman-her-office-smart-woman-482257-25807.jpg",
+        "name": "Olivia F. Barnes, Esq.",
+        "specialty": "Healthcare Law",
+        "experience": "8 Years",
+        "license_number": "®NC-348291"
+    },
+    {
+        "id": 12,
+        "image": "https://i.ibb.co.com/d0qzssTQ/smart-looking-teacher-53876-2304.jpg",
+        "name": "Marcus D. Reed, Esq.",
+        "specialty": "Cybersecurity & Data Privacy",
+        "experience": "6 Years",
+        "license_number": "®MA-564738"
+    }
+]

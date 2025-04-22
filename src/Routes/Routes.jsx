@@ -4,6 +4,7 @@ import Home from "../Pages/Home";
 import MyBookings from "../Pages/MyBookings";
 import Blogs from "../Pages/Blogs";
 import ContactUs from "../Pages/ContactUs";
+import LawyerDetails from "../Pages/LawyerDetails";
 
 const router = createBrowserRouter([
     {
@@ -15,6 +16,7 @@ const router = createBrowserRouter([
           index: true,
           path: '/',
           Component: Home,
+          loader: () => fetch('/LawyersInfo.json'),
         },
 
         {
@@ -30,6 +32,11 @@ const router = createBrowserRouter([
         {
           path: '/contactUs',
           Component: ContactUs,
+        },
+
+        {
+          path: '/lawyersDetails',
+          Component: LawyerDetails,
         }
       ],
     },

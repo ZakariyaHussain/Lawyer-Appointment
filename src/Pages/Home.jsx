@@ -1,12 +1,14 @@
 import React from 'react';
+import { useLoaderData } from 'react-router';
+import Lawyers from '../Components/Lawyers/Lawyers';
 
 const Home = () => {
+    const data = useLoaderData();
+    //console.log(data);
     return (
         <>
-            <div className='text-center my-6 space-y-4'>
-                <h2 className='text-4xl font-extrabold text-[#0F0F0F]'>Our Best Lawyers</h2>
-                <p className='text-[#0F0F0F80]'>Our platform connects you with verified, experienced Lawyers across various specialties — all at your convenience. Whether it's a routine <br></br> checkup or urgent consultation, book appointments in minutes and receive quality care you can trust.</p>
-            </div>
+            
+            <Lawyers lawyers = {data}></Lawyers>
         </>
     );
 };
