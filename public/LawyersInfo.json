@@ -5,7 +5,9 @@
         "name": "Sarah L. Thompson, Esq.",
         "specialty": "Corporate Law & Mergers",
         "experience": "12 Years",
-        "license_number": "®CA-354298"
+        "license_number": "®CA-354298",
+        "availability": ["Monday", "Tuesday", "Thursday"],
+        "fee": 385
     },
     {
         "id": 2,
@@ -13,7 +15,9 @@
         "name": "James R. Nguyen, Esq.",
         "specialty": "Criminal Defense",
         "experience": "15 Years",
-        "license_number": "®TX-278910"
+        "license_number": "®TX-278910",
+        "availability": ["Wednesday", "Friday"],
+        "fee": 485
     },
     {
         "id": 3,
@@ -21,7 +25,9 @@
         "name": "Maria E. Sanchez, Esq.",
         "specialty": "Immigration Law",
         "experience": "9 Years",
-        "license_number": "®NY-184563"
+        "license_number": "®NY-184563",
+        "availability": ["Monday", "Wednesday", "Friday"],
+        "fee": 330
     },
     {
         "id": 4,
@@ -29,7 +35,9 @@
         "name": "William T. Morgan, Esq.",
         "specialty": "Family Law",
         "experience": "20 Years",
-        "license_number": "®FL-347281"
+        "license_number": "®FL-347281",
+        "availability": ["Tuesday", "Thursday"],
+        "fee": 390
     },
     {
         "id": 5,
@@ -37,7 +45,9 @@
         "name": "Ashley K. Patel, Esq.",
         "specialty": "Intellectual Property",
         "experience": "11 Years",
-        "license_number": "®WA-456738"
+        "license_number": "®WA-456738",
+        "availability": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+        "fee": 485
     },
     {
         "id": 6,
@@ -45,7 +55,9 @@
         "name": "Daniel O. Brooks, Esq.",
         "specialty": "Real Estate Law",
         "experience": "13 Years",
-        "license_number": "®IL-394822"
+        "license_number": "®IL-394822",
+        "availability": ["Friday", "Saturday"],
+        "fee": 585
     },
     {
         "id": 7,
@@ -53,7 +65,9 @@
         "name": "Kimberly M. Lee, Esq.",
         "specialty": "Environmental Law",
         "experience": "7 Years",
-        "license_number": "®OR-208347"
+        "license_number": "®OR-208347",
+        "availability": ["Wednesday", "Thursday"],
+        "fee": 850
     },
     {
         "id": 8,
@@ -61,7 +75,9 @@
         "name": "Robert V. Clarke, Esq.",
         "specialty": "Bankruptcy Law",
         "experience": "18 Years",
-        "license_number": "®PA-903215"
+        "license_number": "®PA-903215",
+        "availability": ["Monday", "Tuesday", "Friday"],
+        "fee": 499
     },
     {
         "id": 9,
@@ -69,7 +85,9 @@
         "name": "Nina P. Wallace, Esq.",
         "specialty": "Labor & Employment Law",
         "experience": "10 Years",
-        "license_number": "®OH-782431"
+        "license_number": "®OH-782431",
+        "availability": ["Tuesday", "Thursday", "Saturday"],
+        "fee": 490
     },
     {
         "id": 10,
@@ -77,7 +95,9 @@
         "name": "Eric J. Daniels, Esq.",
         "specialty": "Tax Law",
         "experience": "14 Years",
-        "license_number": "®GA-120834"
+        "license_number": "®GA-120834",
+        "availability": ["Monday", "Wednesday", "Friday"],
+        "fee": 690
     },
     {
         "id": 11,
@@ -85,7 +105,9 @@
         "name": "Olivia F. Barnes, Esq.",
         "specialty": "Healthcare Law",
         "experience": "8 Years",
-        "license_number": "®NC-348291"
+        "license_number": "®NC-348291",
+        "availability": ["Tuesday", "Thursday"],
+        "fee": 500
     },
     {
         "id": 12,
@@ -93,6 +115,8 @@
         "name": "Marcus D. Reed, Esq.",
         "specialty": "Cybersecurity & Data Privacy",
         "experience": "6 Years",
-        "license_number": "®MA-564738"
+        "license_number": "®MA-564738",
+        "availability": ["Monday", "Tuesday", "Wednesday"],
+        "fee": 490
     }
 ]

@@ -22,7 +22,7 @@ const Lawyers = ({ lawyers }) => {
                 <p className='text-[#0F0F0F80]'>Our platform connects you with verified, experienced Lawyers across various specialties — all at your convenience. Whether it's a routine <br></br> checkup or urgent consultation, book appointments in minutes and receive quality care you can trust.</p>
             </div>
             {/* Cards */}
-            <div className='grid grid-cols-2 gap-6 mt-8'>
+            <div className='grid grid-cols-1 md:grid-cols-2 gap-6 mt-8'>
                 {
                     displayCards.map(lawyer => <LawyersCards key={lawyer.id} lawyer={lawyer}></LawyersCards>)
                 }

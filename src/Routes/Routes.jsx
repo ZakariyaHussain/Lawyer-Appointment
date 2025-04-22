@@ -16,7 +16,7 @@ const router = createBrowserRouter([
           index: true,
           path: '/',
           Component: Home,
-          loader: () => fetch('/LawyersInfo.json'),
+          loader: () => fetch('../LawyersInfo.json'),
         },
 
         {
@@ -35,8 +35,10 @@ const router = createBrowserRouter([
         },
 
         {
-          path: '/lawyersDetails',
+          
+          path: '/lawyersDetails/:id',
           Component: LawyerDetails,
+          loader: () => fetch('../LawyersInfo.json'),
         }
       ],
     },
