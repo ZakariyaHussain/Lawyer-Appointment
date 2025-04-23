@@ -1,8 +1,6 @@
 import React from 'react';
 import { Link, NavLink } from 'react-router';
 
-import Banner from './Banner';
-
 const Navbar = () => {
     const links = <>
         <NavLink className={({isActive})=>isActive?'text-[#0EA106]':''} to='/'><li>Home</li></NavLink>
@@ -38,7 +36,7 @@ const Navbar = () => {
                     <a className="bg-[#0EA106] text-white text-xl font-bold px-8 py-4 rounded-full">Contact Now</a>
                 </div>
             </div>
-            <Banner></Banner>
+            
         </>
     );
 };

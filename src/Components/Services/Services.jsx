@@ -21,7 +21,7 @@ const Services = () => {
                     <h2 className="text-[#0F0F0F] text-5xl font-extrabold">
                         <CountUp start={0}
                         end={199}
-                        duration={5}/>+</h2>
+                        duration={10}/>+</h2>
                     <p className="text-[#0F0F0F60] text-xl font-medium">Total Lawyers</p>
                 </div>
 
@@ -31,7 +31,7 @@ const Services = () => {
                     <h2 className="text-[#0F0F0F] text-5xl font-extrabold">
                         <CountUp start={0}
                         end={467}
-                        duration={5}/>+</h2>
+                        duration={10}/>+</h2>
                     <p className="text-[#0F0F0F60] text-xl font-medium">Total Reviews</p>
                 </div>
 
@@ -41,7 +41,7 @@ const Services = () => {
                     <h2 className="text-[#0F0F0F] text-5xl font-extrabold">
                         <CountUp start={0}
                         end={1900}
-                        duration={5}/>+</h2>
+                        duration={10}/>+</h2>
                     <p className="text-[#0F0F0F60] text-xl font-medium">Cases Initiated</p>
                 </div>
 
@@ -51,7 +51,7 @@ const Services = () => {
                     <h2 className="text-[#0F0F0F] text-5xl font-extrabold">
                         <CountUp start={0}
                         end={300}
-                        duration={5}/>+</h2>
+                        duration={10}/>+</h2>
                     <p className="text-[#0F0F0F60] text-xl font-medium">Total Stuffs</p>
                 </div>
             </div>

@@ -1,11 +1,20 @@
 import React from 'react';
 import { useLoaderData, useParams } from 'react-router';
+import { addToStoredDB } from '../Utility/AddToDB';
+import { ToastContainer, toast } from 'react-toastify';
 
 const LawyerDetails = () => {
     const data = useLoaderData();
     const { id } = useParams();
     const lawyer = data.find(lawyers => lawyers.id === parseInt(id));
     const { image, name, specialty, experience, license_number, availability, fee } = lawyer;
+
+    const handleBookAppointment = (id, name) => {
+       
+        addToStoredDB(id, name);
+        // toast('Already exist appointment');
+
+    }
     //console.log(lawyer);
     return (
         <>
@@ -39,10 +48,11 @@ const LawyerDetails = () => {
                         <p className='text-[#141414] text-[18px] font-bold'>Availability</p>
                         <p className='max-w-fit bg-[#09982F20] text-[#09982F] font-medium rounded-full px-4 py-2'>Lawyer Availability Today</p>
                     </div>
-                    <button className='w-full cursor-pointer bg-[#0EA106] text-white rounded-full px-5 py-3.5'>Book Appointment Now</button>
+                    <button onClick={() =>handleBookAppointment(id, name)} className='w-full cursor-pointer bg-[#0EA106] text-white rounded-full px-5 py-3.5'>Book Appointment Now</button>
 
                 </div>
             </div>
+            <ToastContainer></ToastContainer>
 
         </>
     );
