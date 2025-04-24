@@ -30,15 +30,6 @@ const addToStoredDB = (lawyer, navigate ) => {
         
         navigate ("/myBookings");
         
-
     }
 }
 export {addToStoredDB};
-
-
-// export const removeToStore = (id) =>{
-//     const storedLawyerData = addStoredLawyer();
-//     const remainingLawyerData = storedLawyerData.filter(lawyer =>lawyer.id !== id);
-//     localStorage.setItem("bookAppointment", JSON.stringify(remainingLawyerData));
-//     console.log(remainingLawyerData);
-// }

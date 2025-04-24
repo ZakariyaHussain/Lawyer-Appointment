@@ -4,13 +4,10 @@ import { toast } from 'react-toastify';
 
 
 
-const BookingCards = ({ lawyer, deletable }) => {
-    const { id, name, specialty, fee } = lawyer || {};
-    console.log(lawyer);
-    toast();
-    // const handleCancelBooking = (id) => {
-    //     removeToStore(id);
-    // }
+const BookingCards = ({ lawyer }) => {
+    const { name, specialty, fee } = lawyer || {};
+    toast.success(`Success your appointment with ${name}`);
+    
     return (
         <>
             {/* rechart */}
@@ -26,8 +23,7 @@ const BookingCards = ({ lawyer, deletable }) => {
                 </div>
                 <button className='w-full cursor-pointer text-xl font-semibold text-red-500 border border-red-500 rounded-full px-5 py-2'>Cancel Appointment</button>
 
-                {deletable && <button>Cancel Booking</button>}
-                {/*  onClick={() => handleCancelBooking(id)} */}
+                <button>Cancel Booking</button>
             </div>
             
         </>

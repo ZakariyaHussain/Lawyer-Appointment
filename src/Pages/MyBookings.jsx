@@ -2,9 +2,8 @@ import React from 'react';
 import BookingCards from '../Components/Booking/BookingCards';
 import { Link } from 'react-router';
 
-const MyBookings = ({navigate}) => {
-
-    console.log(navigate);
+const MyBookings = ({lawyer}) => {
+    
     return (
         <div className='px-[20px] mx-auto'>
             <div className='bg-[#0F0F0F05] text-center rounded-2xl p-18 mt-20 space-y-4'>
@@ -13,10 +12,7 @@ const MyBookings = ({navigate}) => {
             </div>
             {/* <BookingCards lawyers = {data}></BookingCards> */}
             <div className='grid grid-cols-1 gap-8'>
-                {/* {
-                    data.map(lawyer => <BookingCards key={lawyer.id} lawyer={lawyer}></BookingCards>)
-                } */}
-                <BookingCards lawyer={navigate}></BookingCards>
+                <BookingCards lawyer={lawyer}></BookingCards>
             </div>
             <div className='text-center'>
                 <Link to='/'><button className='btn text-xl font-bold px-6 py-2 rounded-full mt-6'>Go To Home</button></Link>
