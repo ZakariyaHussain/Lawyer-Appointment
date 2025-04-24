@@ -4,8 +4,7 @@ import Navbar from '../Components/Header/Navbar';
 import { Link } from 'react-router';
 
 const Error = () => {
-    const error = useRouteError();
-    console.log(error);
+    useRouteError();
     return (
         <div>
             <Navbar></Navbar>

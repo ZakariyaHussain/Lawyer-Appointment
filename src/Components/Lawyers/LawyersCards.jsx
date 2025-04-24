@@ -2,7 +2,6 @@ import React from 'react';
 import { Link } from 'react-router';
 
 const LawyersCards = ({ lawyer }) => {
-    //console.log(lawyer);
     const { id, image, name, specialty, experience, license_number } = lawyer;
 
     return (
@@ -23,7 +22,7 @@ const LawyersCards = ({ lawyer }) => {
                     <p className='text-[#0F0F0F60] text-[18px] font-medium'>{specialty}</p>
                     <p className='text-[#0F0F0F60] text-[16px] font-medium'>{license_number}</p>
                     <div className="card-actions">
-                        <Link to={`/lawyersDetails/${id}`}><button className="btn w-full text-[#176AE5] font-bold py-2 rounded-full">View Details</button></Link>
+                        <Link to={`/lawyerDetails/${id}`}><button className="btn w-full text-[#176AE5] font-bold py-2 rounded-full">View Details</button></Link>
                     </div>
                 </div>
             </div>

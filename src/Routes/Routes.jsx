@@ -3,7 +3,6 @@ import Root from "../Root/Root";
 import Home from "../Pages/Home";
 import MyBookings from "../Pages/MyBookings";
 import Blogs from "../Pages/Blogs";
-import ContactUs from "../Pages/ContactUs";
 import LawyerDetails from "../Pages/LawyerDetails";
 import Error from "../Pages/Error";
 
@@ -34,7 +33,7 @@ const router = createBrowserRouter([
 
         {
           
-          path: '/lawyersDetails/:id',
+          path: '/lawyerDetails/:id',
           Component: LawyerDetails,
           loader: () => fetch('../LawyersInfo.json'),
         }

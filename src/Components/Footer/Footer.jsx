@@ -28,9 +28,9 @@ const Footer = () => {
                 <nav>
                     <div className="grid grid-flow-col gap-4">
                         
-                        <a href="https://www.linkedin.com/in/zakariya-hussain/"><FaLinkedin size={36}/></a>
-                        <a href="https://www.facebook.com/zakariyahussain89"><FaFacebook size={36}/></a>
-                        <a href="https://github.com/ZakariyaHussain"><FaGithub size={36}/></a>
+                        <a href="https://www.linkedin.com/in/zakariya-hussain/" target='_blank'><FaLinkedin size={36}/></a>
+                        <a href="https://www.facebook.com/zakariyahussain89" target='_blank'><FaFacebook size={36}/></a>
+                        <a href="https://github.com/ZakariyaHussain" target='_blank'><FaGithub size={36}/></a>
                         
                     </div>
                 </nav>

@@ -2,7 +2,6 @@ import React, { useEffect, useState } from 'react';
 import LawyersCards from './LawyersCards';
 
 const Lawyers = ({ lawyers }) => {
-    //console.log(lawyers.length);
     const [displayCards, setDisplayCards] = useState([]);
     const [showAll, setShowAll] = useState(false);
 
