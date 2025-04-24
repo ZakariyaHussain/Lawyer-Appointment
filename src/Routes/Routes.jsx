@@ -5,12 +5,14 @@ import MyBookings from "../Pages/MyBookings";
 import Blogs from "../Pages/Blogs";
 import ContactUs from "../Pages/ContactUs";
 import LawyerDetails from "../Pages/LawyerDetails";
+import Error from "../Pages/Error";
 
 const router = createBrowserRouter([
     {
       path: "/",
       // element: <div>Hello World</div>,
       Component: Root,
+      errorElement: <Error></Error>,
       children: [
         {
           index: true,
@@ -22,16 +24,12 @@ const router = createBrowserRouter([
         {
           path: '/myBookings',
           Component: MyBookings,
+          loader: () => fetch('../LawyersInfo.json'),
         },
 
         {
           path: '/blogs',
           Component: Blogs,
-        },
-
-        {
-          path: '/contactUs',
-          Component: ContactUs,
         },
 
         {

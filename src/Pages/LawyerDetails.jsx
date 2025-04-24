@@ -1,7 +1,8 @@
 import React from 'react';
 import { useLoaderData, useParams } from 'react-router';
 import { addToStoredDB } from '../Utility/AddToDB';
-import { ToastContainer, toast } from 'react-toastify';
+import { ToastContainer } from 'react-toastify';
+import { Link } from 'react-router';
 
 const LawyerDetails = () => {
     const data = useLoaderData();
@@ -9,19 +10,18 @@ const LawyerDetails = () => {
     const lawyer = data.find(lawyers => lawyers.id === parseInt(id));
     const { image, name, specialty, experience, license_number, availability, fee } = lawyer;
 
-    const handleBookAppointment = (id, name) => {
+    const handleBookAppointment = (lawyer) => {
        
-        addToStoredDB(id, name);
-        // toast('Already exist appointment');
+        addToStoredDB(lawyer);
+        
 
     }
-    //console.log(lawyer);
     return (
         <>
             <div className='px-[20px] mx-auto'>
                 <div className='bg-[#0F0F0F05] text-center rounded-2xl p-18 mt-20 space-y-4'>
                     <h2 className='text-4xl font-extrabold text-[#0F0F0F]'>Lawyer’s Profile Details</h2>
-                    <p className='text-[#0F0F0F80]'>Lorem ipsum dolor sit amet consectetur. Sit enim blandit orci tortor amet ut. Suscipit sed est fermentum magna. Quis vitae tempus facilisis <br></br> turpis imperdiet mattis donec dignissim volutpat.</p>
+                    <p className='text-[#0F0F0F80]'>Experienced lawyer dedicated to providing expert legal solutions with integrity and professionalism. Specializing in civil, corporate, and criminal law, I offer personalized legal representation to protect your rights and achieve the best outcomes. Trusted counsel for individuals and businesses alike.</p>
                 </div>
 
                 {/* Details Card */}
@@ -48,7 +48,8 @@ const LawyerDetails = () => {
                         <p className='text-[#141414] text-[18px] font-bold'>Availability</p>
                         <p className='max-w-fit bg-[#09982F20] text-[#09982F] font-medium rounded-full px-4 py-2'>Lawyer Availability Today</p>
                     </div>
-                    <button onClick={() =>handleBookAppointment(id, name)} className='w-full cursor-pointer bg-[#0EA106] text-white rounded-full px-5 py-3.5'>Book Appointment Now</button>
+                    <Link ><button onClick={() =>handleBookAppointment(lawyer)} className='w-full cursor-pointer bg-[#0EA106] text-white rounded-full px-5 py-3.5'>Book Appointment Now</button></Link>
+                    {/* to='/myBookings' */}
 
                 </div>
             </div>

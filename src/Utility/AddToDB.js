@@ -1,9 +1,9 @@
 import { toast } from "react-toastify";
 
 
+
 const addStoredLawyer = () => {
     const storedLawyerSTR = localStorage.getItem("bookAppointment");
-
     if(storedLawyerSTR){
         const storedLawyerData = JSON.parse(storedLawyerSTR);
         return storedLawyerData;
@@ -13,20 +13,28 @@ const addStoredLawyer = () => {
     }
 }
 
-const addToStoredDB = (id, name) => {
+const addToStoredDB = (lawyer) => {
     const storedLawyerData = addStoredLawyer();
-    if(storedLawyerData.includes(id)){
+    if(storedLawyerData.includes(lawyer.id)){
 
-        toast(`Already exist appointment with ${name}`);
+        toast(`Already exist appointment with ${lawyer.name}`);
+        
         
     }else{
-        storedLawyerData.push(id, name);
+        storedLawyerData.push(lawyer.id);
         const data = JSON.stringify(storedLawyerData);
         localStorage.setItem("bookAppointment", data);
-        toast(`Success your appointment with ${name}`);
+        toast(`Success your appointment with ${lawyer.name}`);
         
+
     }
-
-
 }
 export {addToStoredDB};
+
+
+export const removeToStore = (id) =>{
+    const storedLawyerData = addStoredLawyer();
+    const remainingLawyerData = storedLawyerData.filter(lawyer =>lawyer.id !== id);
+    localStorage.setItem("bookAppointment", JSON.stringify(remainingLawyerData));
+    console.log(remainingLawyerData);
+}
